@@ -1,6 +1,6 @@
 # cxt-manager (Archived)
 
-**This project is on pause.** Not abandoned—just waiting for the right time to return.
+**This project is on pause.** Not abandoned.
 
 ---
 
@@ -10,7 +10,7 @@ I started cxt-manager in late 2025 with a clear frustration: every time I starte
 
 The vision was simple: **"Git for AI Context."** Version control for your AI's project memory. A `.cxt/` folder with structured markdown files that any AI could read. Something portable, tool-agnostic, and developer-owned.
 
-The vision shifted a few times in its short life and then I realized the very tools I was using to build this had already solved my pain points.
+The vision shifted a few times during its short life, and then I realized that the very tools I was using to build it had already solved my pain points.
 
 ---
 
@@ -18,9 +18,9 @@ The vision shifted a few times in its short life and then I realized the very to
 
 **Cursor solidified Plan Mode and Ask Mode.** These features now handle exactly what I was trying to solve—systematic context management and planning directly in the IDE. The friction I was fighting against is being addressed at the platform level.
 
-**Claude introduced "Open in Cursor."** This button exports conversation context directly to the IDE in markdown format—precisely what cxt-manager was trying to accomplish manually. AI tools are starting to integrate with each other to solve the context problem.
+**Claude introduced "Open in Cursor."** This button exports conversation context directly to the IDE in markdown format—precisely what cxt-manager was trying to accomplish manually. AI tools are starting to integrate with one another to address the context problem.
 
-**Agents and MCPs matured.** My understanding of AI-assisted development has deepened significantly. I've explored agent architectures, Model Context Protocol servers, and the broader infrastructure of human-AI collaboration. What I was building with cxt-manager was a user specific solution to a problem that's increasingly being solved at the infrastructure/platform level.
+**Agents and MCPs matured.** My understanding of AI-assisted development has deepened significantly. I've explored agent architectures, Model Context Protocol servers, and the broader infrastructure of human-AI collaboration. What I was building with cxt-manager was a user-specific solution to a problem that's increasingly being solved at the infrastructure/platform level.
 
 The tools caught up and leapfrogged over what I was building. A solution was built for my initial problem.
 
@@ -30,9 +30,9 @@ The tools caught up and leapfrogged over what I was building. A solution was bui
 
 **Context is everything.** The core insight remains true: AI assistants are only as good as the context they receive. The "context monkey" problem is real.
 
-**Context Infrastructure** There's a difference between building tools *around* limitations and building tools that *extend* capabilities. cxt-manager was the a workaround for context that AI tools should handle natively.
+**Context Infrastructure** There's a difference between building tools *around* limitations and building tools that *extend* capabilities. cxt-manager was a workaround for context that AI tools should handle natively.
 
-**The ecosystem moves fast** Building developer tools in the AI space means accepting that platforms might absorb your use case. In fact, I often wondered if this tool would be better suited as a plugin or extension. Nonetheless, it's validation that the problem mattered.
+**The ecosystem moves fast** Building developer tools in the AI space means accepting that platforms might absorb your use case. In fact, I often wondered if this tool would be better suited as a plugin or extension. Nonetheless, it validates that the problem mattered.
 
 **MCPs and agentic development are the future.** My exploration of Model Context Protocol servers and agentic workflows revealed a richer model of human-AI collaboration that goes beyond simple context files.
 
